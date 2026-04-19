@@ -27,7 +27,7 @@
     "navigation": {
         "bottom_nav": [
             {
-                "screen_id": "home-3",
+                "screen_id": "home",
                 "path": "\/",
                 "label": "Kitchen Sink",
                 "icon": "",
@@ -37,7 +37,7 @@
         "side_nav": [],
         "drawer": [
             {
-                "screen_id": "home-3",
+                "screen_id": "home",
                 "path": "\/",
                 "title": "Kitchen Sink",
                 "icon": "",
@@ -47,7 +47,7 @@
     },
     "screen_tree": [
         {
-            "screen_id": "home-3",
+            "screen_id": "home",
             "path": "\/",
             "title": "Kitchen Sink",
             "icon": "",
@@ -56,7 +56,7 @@
     ],
     "screens": [
         {
-            "id": "home-3",
+            "id": "home",
             "path": "\/",
             "type": "screen",
             "title": "Kitchen Sink",
